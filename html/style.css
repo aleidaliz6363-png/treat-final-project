@@ -2311,3 +2311,65 @@ footer {
     background-color: #5011cc;
     color: white;
 }
+/* HERO ILLUSTRATION FIX */
+
+.header__img--wrapper {
+    width: 60%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+.header__img {
+    width: 100%;
+    max-width: 768px;
+    height: auto;
+}
+
+/* MOBILE HERO ILLUSTRATION */
+
+@media (max-width: 1024px) {
+    .header__img--wrapper {
+        width: 100%;
+        max-width: 600px;
+        margin: 40px auto 0;
+    }
+
+    .header__img {
+        width: 100%;
+        height: auto;
+    }
+}
+/* TRUSTED CUSTOMERS FIX */
+
+.header__customers--title {
+    font-size: 12px;
+    font-weight: 700;
+    color: #a0aec0;
+    letter-spacing: 0.6px;
+    margin-top: 60px;
+    margin-bottom: 16px;
+}
+
+.header__customers {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    opacity: 0.6;
+}
+
+/* MOBILE TRUSTED CUSTOMERS */
+
+@media (max-width: 1024px) {
+    .header__customers--title {
+        text-align: center;
+        margin-top: 40px;
+    }
+
+    .header__customers {
+        display: block;
+        max-width: 350px;
+        margin: 0 auto;
+    }
+}
