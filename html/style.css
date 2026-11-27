@@ -2352,12 +2352,16 @@ footer {
     margin-bottom: 16px;
 }
 
+
 .header__customers {
     width: 100%;
     max-width: 400px;
     height: auto;
     opacity: 0.6;
+    padding: 0;
+    margin-top: 0;
 }
+
 
 /* MOBILE TRUSTED CUSTOMERS */
 
@@ -2371,5 +2375,21 @@ footer {
         display: block;
         max-width: 350px;
         margin: 0 auto;
+    }
+}
+/* MOBILE HERO SPACING FIX */
+
+@media (max-width: 640px) {
+    .hero__row {
+        gap: 24px;
+    }
+
+    .header__img--wrapper {
+        margin: 16px auto 0;
+    }
+
+    .header__img {
+        width: 100%;
+        height: auto;
     }
 }
