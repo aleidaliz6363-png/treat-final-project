@@ -2393,3 +2393,27 @@ footer {
         height: auto;
     }
 }
+/* STEPS IMAGE FIX */
+
+#steps .steps__image {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#steps .steps__image img {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+}
+
+/* MOBILE STEPS IMAGE */
+
+@media (max-width: 1024px) {
+    #steps .steps__image {
+        width: 100%;
+        max-width: 600px;
+        margin: 0 auto;
+    }
+}
